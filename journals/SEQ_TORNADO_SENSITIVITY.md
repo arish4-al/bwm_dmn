@@ -189,7 +189,7 @@ Pass counts match the report (pooled 787 / 1,788; union 1,284 / 2,331).
 **Run (ORCD, prior-mech-analysis):**
 
 ```bash
-ONLY_STAGE=SO N_SHARDS_B=8 OUT=$ONE_CACHE_DIR/dmn/res/fig45/cvTrue/sensitivity_standard_oddeven625 \
+ONLY_STAGE=SO N_SHARDS_B=8 OUT=/orcd/data/fiete/001/om2/arily/int-brain-lab/ONE/alyx/dmn/res/fig45/cvTrue/sensitivity_standard_oddeven625 \
   CELL_TYPES_B=$PWD/data/fig45/cell_types_oddeven_pass.npy bash scripts/submit_fig45_sensitivity.sh
 ```
 
